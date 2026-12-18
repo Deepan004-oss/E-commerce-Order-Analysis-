@@ -21,3 +21,17 @@ The E-commerce Order Analytics project focuses on analyzing more than 20,000 e-c
 - How do cancellations and returns affect operations?
 
 ## Process
+- Collected and reviewed e-commerce order records to understand the dataset structure and business requirements.
+- Cleaned and transformed data using Excel and Power Query, handling missing values, duplicates, and inconsistencies.
+- Established relationships between relevant tables and structured the data model to support accurate calculations and reporting.
+- Created relationships and developed DAX measures to calculate key business metrics and performance indicators.
+- Interpreted analytical results to identify sales trends, valuable customer segments, operational challenges, and product performance opportunities.
+
+## Key Insights
+- Identify the highest-revenue months and seasonal sales trends.
+- Determine the contribution of repeat customers to overall revenue.
+- Identify high-value customer groups and their purchasing patterns.
+- Identify shipping methods with better delivery efficiency.
+- Highlight frequently returned products and common return reasons.
+- Identify products and categories generating the highest and lowest profits.
+- Identify regions contributing significantly to overall sales.
