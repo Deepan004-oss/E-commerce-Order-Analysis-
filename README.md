@@ -2,6 +2,8 @@
 ## Project Objective 
 The E-commerce Order Analytics project focuses on analyzing more than 20,000 e-commerce transactions to understand overall sales performance, customer purchasing behavior, delivery efficiency, return patterns, and product profitability.The project involves transforming raw transactional data into meaningful business insights through data cleaning, data modeling, analytical calculations, and interactive dashboard development.A Power BI dashboard was developed to help business stakeholders monitor key performance indicators (KPIs), identify operational challenges, understand customer behavior, and make informed business decisions.
 
+
+
 ## Questions?
 -  What is the overall sales and profit performance?
 - How are sales performing month over month and year over year?
